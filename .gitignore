@@ -34,3 +34,6 @@ next-env.d.ts
 
 # local lock files
 /state/
+
+# script output
+/scripts/out/
